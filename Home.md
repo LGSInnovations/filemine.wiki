@@ -1,4 +1,4 @@
-# Welcome to the FileMine wiki!
+# FileMine Wiki
 
 ## How to update gh-pages
 
