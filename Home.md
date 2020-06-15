@@ -11,3 +11,4 @@
 * `git commit -m "update gh-pages index.html"`
 * `git push`
 * `git checkout master`
+(New code should be served within ~5 seconds at https://lgsinnovations.github.io/filemine/)
